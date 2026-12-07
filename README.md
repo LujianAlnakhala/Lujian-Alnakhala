@@ -28,4 +28,4 @@ I'm a university student passionate about programming, data science, and artific
 
 ---
 
-⭐ Thanks for visiting my profile!
+ Thanks for visiting my profile!
